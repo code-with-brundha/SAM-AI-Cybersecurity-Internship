@@ -54,6 +54,7 @@ C → F
 X → A
 Y → B
 Z → C
+```
 
 ## Testing
 
@@ -78,6 +79,7 @@ Input Validation
 
 ## Project Structure
 
+```text
 Task-1-Caesar-Cipher/
 │
 ├── caesar_cipher.py
@@ -89,7 +91,7 @@ Task-1-Caesar-Cipher/
     ├── Decryption.png
     ├── Input-validation.png
     └── Exit.png
-    
+``` 
 
 ## Learning Outcomes
 
@@ -107,4 +109,5 @@ Through this project, I gained practical understanding of:
 
 ### Brundha R
 Cyber Security Internship Project
+
 SAM AI Technologes
