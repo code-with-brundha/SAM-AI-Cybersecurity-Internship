@@ -1,4 +1,4 @@
-# 🔐 Password Strength Checker
+# Task 2: Password Strength Checker
 
 A Python-based password strength checker that evaluates a password against multiple security criteria and classifies it as Weak, Medium, or Strong.
 
@@ -16,29 +16,29 @@ The program calculates a score based on the number of criteria satisfied and pro
 
 > **Note:** This is an educational password-strength checking tool. It does not store submitted passwords and should not be treated as a complete real-world password security solution.
 
-## 🎯 Objective
+##  Objective
 
 The objective of this project is to understand basic password security concepts and implement a Python program that evaluates password strength based on common password requirements.
 
-## ✨ Features
+## Features
 
-- 🔐 Password strength evaluation
-- 📊 Score calculation out of 5
-- 🟢 Weak, Medium, and Strong classification
-- 📏 Minimum length checking
-- 🔠 Uppercase and lowercase detection
-- 🔢 Number detection
-- 🔣 Special character detection
-- 📋 Detailed criteria feedback
-- ⚠️ Empty password validation
-- 💻 Interactive command-line interface
+-  Password strength evaluation
+-  Score calculation out of 5
+-  Weak, Medium, and Strong classification
+-  Minimum length checking
+-  Uppercase and lowercase detection
+-  Number detection
+-  Special character detection
+-  Detailed criteria feedback
+-  Empty password validation
+-  Interactive command-line interface
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python 3**
 - **VS Code**
 
-## ⚙️ Password Strength Criteria
+## Password Strength Criteria
 
 The program evaluates the password using five criteria:
 
@@ -113,6 +113,7 @@ Through this project, I gained practical understanding of:
 ## Author
 
 Brundha R
+
 Cyber Security Internship Project
 
-SAM AI Technologes
+SAM AI Technologies
