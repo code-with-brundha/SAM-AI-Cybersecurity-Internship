@@ -1,4 +1,4 @@
-# 🔐 Password Generator
+# Task 3: Password Generator
 
 A Python-based password generator that creates random passwords according to the user's selected length and character types.
 
@@ -21,17 +21,17 @@ The objective of this project is to understand how secure random password genera
 
 ## ✨ Features
 
-* 🔐 Random password generation
-* 🔢 User-defined password length
-* 🔠 Uppercase character selection
-* 🔡 Lowercase character selection
-* 🔢 Number selection
-* 🔣 Special character selection
-* ✅ Guarantees at least one character from every selected type
-* 🔀 Randomly shuffles generated characters
-* ⚠️ Password length validation
-* ⚠️ Invalid input handling
-* 💻 Interactive command-line interface
+*  Random password generation
+*  User-defined password length
+*  Uppercase character selection
+*  Lowercase character selection
+*  Number selection
+*  Special character selection
+*  Guarantees at least one character from every selected type
+*  Randomly shuffles generated characters
+*  Password length validation
+*  Invalid input handling
+*  Interactive command-line interface
 
 ## 🛠️ Technologies Used
 
@@ -72,13 +72,13 @@ The remaining characters are then selected randomly from the combined character 
 
 Finally, the generated characters are shuffled before the password is displayed.
 
-## 🔐 Why `secrets`?
+##  Why `secrets`?
 
 The project uses Python's built-in `secrets` module instead of the standard `random` module for password generation.
 
 The `secrets` module is designed for generating random values for security-sensitive applications and is therefore more appropriate for a password-generation project.
 
-## 📊 Password Generation Example
+##  Password Generation Example
 
 ```text
 ========================================
@@ -96,7 +96,7 @@ Generated Password: G7@pL2#xQ9!m
 
 The generated password will vary each time the program is executed.
 
-## 💻 Usage
+##  Usage
 
 ### 1. Enter Password Length
 
