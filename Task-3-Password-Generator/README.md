@@ -218,3 +218,7 @@ Through this project, I gained practical understanding of:
 ## 👩‍💻 Author
 
 **Brundha R**
+
+Cyber Security Internship
+
+SAM AI Technologies
