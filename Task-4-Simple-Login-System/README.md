@@ -123,6 +123,5 @@ Through this project, I gained practical understanding of:
 
 Brundha R
 
-Cyber Security Internship Project
+Cyber Security Project
 
-SAM AI Technologies
